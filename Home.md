@@ -28,5 +28,5 @@ Configuration.EntityFramework is a custom configuration provider for the [.NET C
 
 ## How do I [Get Started](https://github.com/thinkabouthub/Configuration.EntityFramework/wiki/getting-started/) with Configuration.EntityFramework?
 
-## Where can I find latest [NuGet packages](https://www.nuget.org/packages?q=configuration.entityframework) for Configuration.EntityFramework?
+## Where can I find latest [NuGet package](https://www.nuget.org/packages?q=configuration.entityframework) for Configuration.EntityFramework?
 
