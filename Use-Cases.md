@@ -1,0 +1,1 @@
+#Some Use Cases for adopting Configuration.EntityFramework#
