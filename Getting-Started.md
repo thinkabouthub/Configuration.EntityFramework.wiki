@@ -7,10 +7,22 @@ Install the latest [Nuget Package](https://www.nuget.org/packages?q=configuratio
 [Create a Repository](https://github.com/thinkabouthub/Configuration.EntityFramework/wiki/Creating-the-Repository) compatible with EntityFrameworkCore and the ConfigurationContext.
 
 # Step 3
-[Add configuration data](https://github.com/thinkabouthub/Configuration.EntityFramework/wiki/Adding-settings-to-the-Repository) to the repository.
+[Add configuration data](https://github.com/thinkabouthub/Configuration.EntityFramework/wiki/Add-settings-to-the-Repository) to the repository.
 
 # Step 4
-Initialise Configuration.EntityFramework using **AddEntityFrameworkConfig**.
+Initialise Configuration.EntityFramework using the **AddEntityFrameworkConfig** method.
+
+Note the connection string can be configured via the [DbContextOptionBuilder](https://docs.efproject.net/en/latest/miscellaneous/configuring-dbcontext.html) as in the following sample.
+
+Alternatively, a ConnectionString can be added to the local config. In the case of an .xproj project, this would mean the appsettings.json file.
+
+```C#
+{
+  "ConnectionStrings": {
+    "ConfigurationContext": "Data Source=.;Initial Catalog=Configuration.Samples;Integrated Security=True"
+  }
+}
+``` 
 
 ```C#
 var config = new ConfigurationBuilder()
