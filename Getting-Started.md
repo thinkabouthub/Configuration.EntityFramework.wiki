@@ -7,7 +7,7 @@ Install the latest [Nuget Package](https://www.nuget.org/packages?q=configuratio
 [Create a Repository](https://github.com/thinkabouthub/Configuration.EntityFramework/wiki/Creating-the-Repository) compatible with EntityFrameworkCore and the ConfigurationContext.
 
 # Step 3
-Add configuration data to the repository.
+[Add configuration data](https://github.com/thinkabouthub/Configuration.EntityFramework/wiki/Adding-settings-to-the-Repository) to the repository.
 
 # Step 4
 Initialise Configuration.EntityFramework using **AddEntityFrameworkConfig**.
