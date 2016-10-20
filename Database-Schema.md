@@ -52,3 +52,6 @@ GO
 ALTER TABLE [Configuration].[Setting] CHECK CONSTRAINT [FK_Setting_Section_SectionId]
 GO
 ```  
+
+# Diagram
+<img src="https://github.com/thinkabouthub/Configuration.EntityFramework/blob/master/database_schema.png" width="600">
