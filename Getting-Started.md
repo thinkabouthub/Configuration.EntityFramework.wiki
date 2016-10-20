@@ -12,11 +12,7 @@ Install the latest [Nuget Package](https://www.nuget.org/packages?q=configuratio
 # Step 4
 Initialise Configuration.EntityFramework using the **AddEntityFrameworkConfig** method.
 
-Note the connection string can be configured via the [DbContextOptionBuilder](https://docs.efproject.net/en/latest/miscellaneous/configuring-dbcontext.html) as in the following sample.
-
-Alternatively, a ConnectionString can be added to the local config. In the case of an .xproj project, this would mean the appsettings.json file.
-
-```C#
+```json
 {
   "ConnectionStrings": {
     "ConfigurationContext": "Data Source=.;Initial Catalog=Configuration.Samples;Integrated Security=True"
@@ -56,3 +52,8 @@ Get Configuration Value for Key.
 ```C# 
 var setting = config.GetValue<string>("TestSetting");
 ``` 
+
+## Configuring the ConnectionString
+Note the connection string can be configured via the [DbContextOptionBuilder](https://docs.efproject.net/en/latest/miscellaneous/configuring-dbcontext.html) as in the following sample.
+
+Alternatively, a ConnectionString can be added to the local config settings. In the case of an .xproj project, this would mean the appsettings.json file.
