@@ -25,4 +25,4 @@
 * SetValue(object value) - Will serialise the value provided as a Json compliant string and assign to the Json field.
 
 # Diagram
-<https://github.com/thinkabouthub/Configuration.EntityFramework/blob/master/domain_model.png" width="500">
+<img src="https://github.com/thinkabouthub/Configuration.EntityFramework/blob/master/domain_model.png" width="500">
