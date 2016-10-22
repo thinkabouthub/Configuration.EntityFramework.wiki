@@ -7,7 +7,7 @@ Install the latest [Nuget Package](https://www.nuget.org/packages?q=configuratio
 [Create a Repository](https://github.com/thinkabouthub/Configuration.EntityFramework/wiki/Creating-the-Repository) compatible with EntityFrameworkCore and the ConfigurationContext.
 
 # Step 3
-[Add configuration data](https://github.com/thinkabouthub/Configuration.EntityFramework/wiki/Add-settings-to-the-Repository) to the repository.
+[Add your settings](https://github.com/thinkabouthub/Configuration.EntityFramework/wiki/Add-settings-to-the-Repository) to the repository.
 
 # Step 4
 Initialise Configuration.EntityFramework using the **AddEntityFrameworkConfig** method.
@@ -28,10 +28,11 @@ var config = new ConfigurationBuilder()
    .Build();
 ```     
 
-# Step 5
-Start accessing your settings.
-
 ## Quick start
+
+Having completed steps 1 - 4, you are now ready to start accessing your settings.
+
+The following snippets provide sample code for retrieving your settings via the IConfiguration instance which is returned by the ConfigurationBuilder.Build() method.
 
 Check Configuration Section Exists.
 ```C#            
