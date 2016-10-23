@@ -1,6 +1,6 @@
 ##Some Use Cases for adopting Configuration.EntityFramework##
 
-There are many compelling use cases for using the Configuration.EntityFramework and persisting your settings to a database. However, we'll cover just a few here.
+There are many compelling use cases for using Configuration.EntityFramework and persisting your settings to a database. However, we'll cover just a few here.
 
 ##Deep Software Stack##
 In many cases, particularly enterprise systems, the software stack may be comprised of many parts, for example a Windows Service, Web Application, Web API and Desktop Application. Each of these parts will most likely have its own configuration file which must be deployed and maintained. With Configuration.EntityFramework, the settings related to these parts can be centrally stored and maintained, reducing the effort and risk associated with software deployment, upgrades and frequent or occasional configuration changes.
