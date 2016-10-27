@@ -8,6 +8,6 @@ In following sample, an Application Scope "PayrollWebAPI" is provided. This will
 var config = new ConfigurationBuilder()
    .SetBasePath(Environment.CurrentDirectory)
    .AddJsonFile("appsettings.json", true, true)
-   .AddEntityFrameworkConfig(**"PayrollWebAPI"**, builder => builder.UseSqlServer(@"Data Source=.;Initial Catalog=Configuration;Integrated Security=True"))
+   .AddEntityFrameworkConfig("PayrollWebAPI", builder => builder.UseSqlServer(@"Data Source=.;Initial Catalog=Configuration;Integrated Security=True"))
    .Build();
 ```  
