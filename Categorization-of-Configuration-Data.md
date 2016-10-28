@@ -7,11 +7,11 @@ The Configuration.EntityFramework provider supports the following categorization
    The Configuration Section allows settings to be grouped based on a common responsibility such as 'connectionStrings'. A section may also represent a complex type which has been serialized into a Json formatted string.
 
 # 3. Aspect 
-In addition to 'Application' and 'Section' you can now categorize data based on 'Aspect'. An aspect represents a cross-cutting concern within an application such as Culture related strings. If you're using the Configuration database to store such data, it should be returned via the [IStringLocalizer](https://docs.asp.net/en/latest/fundamentals/localization.html) and not the ConfigurationProvider. While .NET Core comes with a IStringLocalizer for ResourceFiles, Configuration.EntityFramework.Localization provides a custom IStringLocalizer called [EfStringLocalizer](https://github.com/thinkabouthub/Configuration.EntityFramework/wiki/Localization-and-EfStringLocalizer) which will retrieve Culture related strings from the Configuration Database.
+In addition to 'Application' and 'Section' you can now categorize data based on 'Aspect'. An aspect represents a cross-cutting concern within an application such as Culture related strings. If you're using the Configuration database to store such data, it should be returned via the [IStringLocalizer](https://docs.asp.net/en/latest/fundamentals/localization.html) and not the ConfigurationProvider. While .NET Core comes with a IStringLocalizer for ResourceFiles, Configuration.EntityFramework.Localization provides a custom IStringLocalizer called [EFStringLocalizer](https://github.com/thinkabouthub/Configuration.EntityFramework/wiki/Localization-and-EFStringLocalizer) which will retrieve Culture related strings from the Configuration Database.
 
 So that the ConfigurationProvider does not retrieve data related to the localization aspect, by default, it will only return data where the Aspect is set to 'settings'.
 
-Likewise, the EfStringLocalizer will only retrieve string values where the Aspect is set to 'localization'.
+Likewise, the EFStringLocalizer will only retrieve string values where the Aspect is set to 'localization'.
 
 ## Sample Configuration
 
@@ -30,4 +30,4 @@ Likewise, the EfStringLocalizer will only retrieve string values where the Aspec
 
 # In Summary
 * By default, the [Configuration.EntityFramework] (https://www.nuget.org/packages?q=configuration.entityframework) provider will retrieve data where the Aspect is set to 'settings'.
-* The EfStringLocalizer located in Configuration.EntityFramework.Localization will retrieve string values where the Aspect is set to 'localization'.
+* The EFStringLocalizer located in Configuration.EntityFramework.Localization will retrieve string values where the Aspect is set to 'localization'.
