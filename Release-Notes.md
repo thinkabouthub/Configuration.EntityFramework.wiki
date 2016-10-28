@@ -1,2 +1,2 @@
-# [configuration.entityframework 1.0.1.27](https://www.myget.org/feed/configuration-entityframework/package/nuget/Configuration.EntityFramework/1.0.1.27)
+# [configuration.entityframework 1.0.1.28](https://www.nuget.org/packages/Configuration.EntityFramework/1.0.1.28)
 Addition of the ['Aspect'](https://github.com/thinkabouthub/Configuration.EntityFramework/wiki/What-is-a-configuration-Aspect) field to the Section [table](https://github.com/thinkabouthub/Configuration.EntityFramework/wiki/Database-Schema). With the Aspect field, cross-cutting configuration data can be more effectively categorised.
