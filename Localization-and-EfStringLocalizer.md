@@ -1,1 +1,1 @@
-While .NET Core comes with a IStringLocalizer for ResourceFiles, Configuration.EntityFramework.Localization provides a custom IStringLocalizer called EfStringLocalizer which will retrieve Culture related strings from the Configuration Database.
+While .NET Core comes with a [IStringLocalizer](https://docs.asp.net/en/latest/fundamentals/localization.html) for ResourceFiles, Configuration.EntityFramework.Localization provides a custom IStringLocalizer called EfStringLocalizer which will retrieve Culture related strings from the Configuration Database.
