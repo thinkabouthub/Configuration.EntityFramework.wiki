@@ -1,4 +1,4 @@
-The Configuration.EntityFramework provider allows application settings to be categorised based on
+The Configuration.EntityFramework provider supports the following categorization of data
 
 # 1. Application  
    Configuration data can be [associated](https://github.com/thinkabouthub/Configuration.EntityFramework/wiki/Add-settings-to-the-Repository) with a particular application. When accessing settings via the .NET Core Configuration System, you can nominate to only retrieve settings for the [current application](https://github.com/thinkabouthub/Configuration.EntityFramework/wiki/Get-Settings-for-an-Application).
