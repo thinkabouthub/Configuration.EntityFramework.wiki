@@ -6,7 +6,7 @@ The  repository can be populated via a script, database tooling or even the Enti
 ```C#
 using (var context = new ConfigurationContext())
 {
-    var section = new SectionEntity() { ApplicationName = "Sample", SectionName = "appSettings" };
+    var section = new SectionEntity() { ApplicationName = "Sample", SectionName = "appSettings", Aspect = "settings" };
     context.Sections.Add(section);
     context.SaveChanges();
 
