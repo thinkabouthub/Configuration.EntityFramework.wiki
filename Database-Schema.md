@@ -90,6 +90,10 @@ GO
 # Constraints 
 ```sql
 GO
+ALTER TABLE [Configuration].[Section] ADD  CONSTRAINT [DF_Section_Modified]  DEFAULT (getdate()) FOR [Modified]
+GO
+ALTER TABLE [Configuration].[Setting] ADD  CONSTRAINT [DF_Setting_Modified]  DEFAULT (getdate()) FOR [Modified]
+GO
 ALTER TABLE [Configuration].[Setting]  WITH CHECK ADD  CONSTRAINT [FK_Setting_Section_SectionId] FOREIGN KEY([SectionId])
 REFERENCES [Configuration].[Section] ([Id])
 ON DELETE CASCADE
