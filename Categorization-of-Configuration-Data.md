@@ -11,7 +11,7 @@ In addition to 'Application' and 'Section' you can now categorize data based on 
 
 So that the ConfigurationProvider does not retrieve data related to the localization aspect, by default, it will only return data where the Aspect is set to 'settings'.
 
-Likewise, the EFStringLocalizer will only retrieve string values where the Aspect is set to 'localization'.
+Likewise, the [EFStringLocalizer](https://github.com/thinkabouthub/Configuration.EntityFramework/wiki/Localization-and-EFStringLocalizer) will only retrieve string values where the Aspect is set to 'localization'.
 
 ## Sample Configuration
 
