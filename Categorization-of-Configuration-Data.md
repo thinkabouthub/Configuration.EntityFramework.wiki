@@ -23,5 +23,5 @@ In addition to 'Application' and 'Section' you can now categorize data based on 
 ***
 
 ## In Summary
-* The [Configuration.EntityFramework](https://www.nuget.org/packages?q=configuration.entityframework) provider will retrieve settings where the aspect is set to 'settings'
+* By default, the [Configuration.EntityFramework](https://www.nuget.org/packages?q=configuration.entityframework) provider will retrieve settings where the aspect is set to 'settings'
 * The custom IStringLocalizer in Configuration.EntityFramework.Localization will retrieve strings where the aspect is set to 'localization'.
