@@ -10,21 +10,19 @@ The section table allows settings to be grouped and categorised.
 
 ```sql
 GO
-CREATE TABLE [Configuration].[Setting](
+CREATE TABLE [Configuration].[Section](
 	[Id] [int] IDENTITY(1,1) NOT NULL,
-	[DefaultValue] [nvarchar](max) NULL,
-	[Value] [nvarchar](max) NULL,
-	[Key] [nvarchar](50) NOT NULL,
+	[ApplicationName] [nvarchar](50) NOT NULL,
+	[Aspect] [nvarchar](50) NULL,
+	[SectionName] [nvarchar](50) NOT NULL,
 	[Modified] [datetime2](7) NULL,
 	[ModifiedUser] [nvarchar](50) NULL,
-	[SectionId] [int] NOT NULL,
 	[Timestamp] [timestamp] NOT NULL,
-	[ValueType] [nvarchar](max) NULL,
-    CONSTRAINT [PK_Setting] PRIMARY KEY CLUSTERED 
+    CONSTRAINT [PK_Section] PRIMARY KEY CLUSTERED 
     (
 	    [Id] ASC
     )
-) 
+)
 GO
 CREATE NONCLUSTERED INDEX [IX_Section_ApplicationName_Aspect] ON [Configuration].[Section]
 (
