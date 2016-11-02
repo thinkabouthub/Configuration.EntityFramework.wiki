@@ -23,7 +23,7 @@ Define application settings
 ### Sample Configuration.Section table
 
 | ApplicationName        | Aspect           | Section              |
-| ---------------------- |:----------------:| --------------------:| 
+| ---------------------- | ---------------- | -------------------- | 
 | PayrollWebAPI          | settings         | appSettings          |
 | PayrollWebAPI          | settings         | connectionStrings    |
 
@@ -33,7 +33,7 @@ Define localized strings for Australia and France compatible with EFStringLocali
 ### Sample Configuration.Section table
 
 | ApplicationName        | Aspect           | Section           | 
-| ---------------------- |:----------------:| -----------------:|
+| ---------------------- | ---------------- | ----------------- |
 | PayrollWebAPI          | localization     | en-AU             |                                                
 | PayrollWebAPI          | localization     | fr-FR             |    
 
@@ -46,7 +46,7 @@ Segment appSettings for UserA and UserB
 ### Sample Configuration.Section table
 
 | ApplicationName        | Aspect           | Section           | Descriminator               |
-| ---------------------- |:----------------:| -----------------:| ---------------------------:| 
+| ---------------------- | ---------------- | ----------------- | --------------------------- | 
 | PayrollWebAPI          | settings         | appSettings       | {"Username":"UserA"}        |
 | PayrollWebAPI          | settings         | appSettings       | {"Username":"UserB"}        |
 
@@ -57,7 +57,7 @@ Segment appSettings related to Test Environment for UserA and UserB
 ### Sample Configuration.Section table
 
 | ApplicationName        | Aspect           | Section           | Descriminator                                  |
-| ---------------------- |:----------------:| -----------------:| ----------------------------------------------:| 
+| ---------------------- | ---------------- | ----------------- | ---------------------------------------------- | 
 | PayrollWebAPI          | settings         | appSettings       | {"Environment":"Testing", "Username":"UserA"}  |
 | PayrollWebAPI          | settings         | appSettings       | {"Environment":"Testing", "Username":"UserB"}  |
 
