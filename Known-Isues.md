@@ -1,4 +1,4 @@
-## 1 [IX_Section_ApplicationName_SectionName_Aspect_Discriminator](https://github.com/aspnet/EntityFramework/issues/6919)
+## 1 [EntityFramework not creating Constraint](https://github.com/aspnet/EntityFramework/issues/6919)
 
 ## Issue Description
 The [IX_Section_ApplicationName_SectionName_Aspect_Discriminator](https://github.com/thinkabouthub/Configuration.EntityFramework/wiki/Database-Schema) constraint is not being generated when the database is created via the EntityFramework ConfigurationContext EnsureCreated() method. Unfortunately this is a known bug with EntityFramework. To track this issue please refer to [bug 6919](https://github.com/aspnet/EntityFramework/issues/6919)
