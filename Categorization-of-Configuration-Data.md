@@ -13,21 +13,52 @@ So that the ConfigurationProvider does not retrieve data related to the localiza
 
 Likewise, the [EFStringLocalizer](https://github.com/thinkabouthub/Configuration.EntityFramework/wiki/Localization-and-EFStringLocalizer) will only retrieve string values where the Aspect is set to 'localization'.
 
-## Sample Configuration
-
-***
-
-
-| ApplicationName        | Aspect           | Section           |
-| ---------------------- |:----------------:| -----------------:|
-| PayrollWebAPI          | settings         | appSettings       |
-| PayrollWebAPI          | settings         | connectionStrings |
-| PayrollWebAPI          | localization     | en-AU             |
-| PayrollWebAPI          | localization     | fr-FR             |
-
-
-***
-
-# In Summary
+### In Summary
 * By default, the [Configuration.EntityFramework] (https://www.nuget.org/packages?q=configuration.entityframework) provider will retrieve data where the Aspect is set to 'settings'.
 * The EFStringLocalizer located in Configuration.EntityFramework.Localization will retrieve string values where the Aspect is set to 'localization'.
+
+## Example 1
+Define application settings 
+
+### Sample Configuration.Section table
+
+| ApplicationName        | Aspect           | Section              |
+| ---------------------- |:----------------:| --------------------:| 
+| PayrollWebAPI          | settings         | appSettings          |
+| PayrollWebAPI          | settings         | connectionStrings    |
+
+## Example 2
+Define localized strings for Australia and France compatible with EFStringLocalizer
+
+### Sample Configuration.Section table
+
+| ApplicationName        | Aspect           | Section           | 
+| ---------------------- |:----------------:| -----------------:|
+| PayrollWebAPI          | localization     | en-AU             |                                                
+| PayrollWebAPI          | localization     | fr-FR             |    
+
+# 4. Descriminator 
+With the Configuration.EntityFramework provider, data can be categorized based on Application, Section and Aspect. However, if greater granularity is required then the Descriminator field can be used. With the Descriminator field, a configuration section can be categorized via a collection of Key-Value pairs defined using a Json formatted string. 
+
+## Example 1
+Segment appSettings for UserA and UserB
+
+### Sample Configuration.Section table
+
+| ApplicationName        | Aspect           | Section           | Descriminator               |
+| ---------------------- |:----------------:| -----------------:| ---------------------------:| 
+| PayrollWebAPI          | settings         | appSettings       | {"Username":"UserA"}        |
+| PayrollWebAPI          | settings         | appSettings       | {"Username":"UserB"}        |
+
+
+## Example 2
+Segment appSettings related to Test Environment for UserA and UserB
+
+### Sample Configuration.Section table
+
+| ApplicationName        | Aspect           | Section           | Descriminator                                  |
+| ---------------------- |:----------------:| -----------------:| ----------------------------------------------:| 
+| PayrollWebAPI          | settings         | appSettings       | {"Environment":"Testing", "Username":"UserA"}  |
+| PayrollWebAPI          | settings         | appSettings       | {"Environment":"Testing", "Username":"UserB"}  |
+
+
