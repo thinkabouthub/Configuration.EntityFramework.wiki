@@ -1,9 +1,9 @@
-# [configuration.entityframework 1.0.1.44](https://www.nuget.org/packages/Configuration.EntityFramework/1.0.1.44)
-Addition of the ['Descriminator'](https://github.com/thinkabouthub/Configuration.EntityFramework/wiki/Categorization-of-Data) field to the Section [table](https://github.com/thinkabouthub/Configuration.EntityFramework/wiki/Database-Schema). With the Descriminator field, a configuration section can be further categorized via a collection of Key-Value pairs defined using a Json formatted string.
+# [configuration.entityframework 1.0.1.46](https://www.nuget.org/packages/Configuration.EntityFramework/1.0.1.46)
+Addition of the ['Discriminator'](https://github.com/thinkabouthub/Configuration.EntityFramework/wiki/Categorization-of-Data) field to the Section [table](https://github.com/thinkabouthub/Configuration.EntityFramework/wiki/Database-Schema). With the Discriminator field, a configuration section can be further categorized via a collection of Key-Value pairs defined using a Json formatted string.
 
 If you are upgrading from an earlier version of configuration.entityframework, you will need to perform the following  step
 
-1. Add the ['Descriminator' column to the Section table](https://github.com/thinkabouthub/Configuration.EntityFramework/wiki/Database-Schema)
+1. Add the ['Discriminator' column to the Section table](https://github.com/thinkabouthub/Configuration.EntityFramework/wiki/Database-Schema)
 
 ### Sample Code
 Filter appSettings for 'Patrick'.
