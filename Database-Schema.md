@@ -14,7 +14,7 @@ CREATE TABLE [Configuration].[Section](
 	[Id] [int] IDENTITY(1,1) NOT NULL,
 	[ApplicationName] [nvarchar](50) NOT NULL,
 	[Aspect] [nvarchar](50) NULL,
-	[Descriminator] [nvarchar](450) NULL,
+	[Discriminator] [nvarchar](450) NULL,
 	[SectionName] [nvarchar](50) NOT NULL,
 	[Modified] [datetime2](7) NULL,
 	[ModifiedUser] [nvarchar](50) NULL,
@@ -23,12 +23,12 @@ CREATE TABLE [Configuration].[Section](
     (
 	    [Id] ASC
     ),
-    CONSTRAINT [IX_Section_ApplicationName_SectionName_Aspect_Descriminator] UNIQUE NONCLUSTERED 
+    CONSTRAINT [IX_Section_ApplicationName_SectionName_Aspect_Discriminator] UNIQUE NONCLUSTERED 
 	(
 		[ApplicationName] ASC,
 		[Aspect] ASC,
 		[SectionName] ASC,
-		[Descriminator] ASC
+		[Discriminator] ASC
 	)
 )
 GO
@@ -59,15 +59,6 @@ GO
 
 # Indexes
 ```sql
-GO
-CREATE UNIQUE NONCLUSTERED INDEX [IX_Section_ApplicationName_SectionName_Aspect_Descriminator] ON [Configuration].[Section]
-(
-	[ApplicationName] ASC,
-	[Aspect] ASC,
-	[SectionName] ASC,
-	[Descriminator] ASC
-)
-WHERE ([ApplicationName] IS NOT NULL AND [SectionName] IS NOT NULL)
 GO
 CREATE NONCLUSTERED INDEX [IX_Setting_SectionId] ON [Configuration].[Setting]
 (
