@@ -23,13 +23,6 @@ CREATE TABLE [Configuration].[Section](
     (
 	    [Id] ASC
     ),
-    CONSTRAINT [IX_Section_ApplicationName_SectionName_Aspect_Discriminator] UNIQUE NONCLUSTERED 
-	(
-		[ApplicationName] ASC,
-		[Aspect] ASC,
-		[SectionName] ASC,
-		[Discriminator] ASC
-	)
 )
 GO
 ```  
@@ -71,6 +64,15 @@ GO
 
 # Constraints 
 ```sql
+GO
+CREATE UNIQUE NONCLUSTERED INDEX [IX_Section_ApplicationName_Aspect_SectionName_Discriminator] ON [Configuration].[Section]
+(
+	[ApplicationName] ASC,
+	[Aspect] ASC,
+	[SectionName] ASC,
+	[Discriminator] ASC
+)
+WHERE ([ApplicationName] IS NOT NULL AND [Aspect] IS NOT NULL AND [SectionName] IS NOT NULL AND [Discriminator] IS NULL)
 GO
 ALTER TABLE [Configuration].[Section] ADD  CONSTRAINT [DF_Section_Modified]  DEFAULT (getdate()) FOR [Modified]
 GO
