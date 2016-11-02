@@ -60,11 +60,6 @@ GO
 # Indexes
 ```sql
 GO
-CREATE NONCLUSTERED INDEX [IX_Setting_SectionId] ON [Configuration].[Setting]
-(
-	[SectionId] ASC
-)
-GO
 CREATE UNIQUE NONCLUSTERED INDEX [IX_Setting_SectionId_Key] ON [Configuration].[Setting]
 (
 	[SectionId] ASC,
