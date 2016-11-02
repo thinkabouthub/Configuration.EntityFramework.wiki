@@ -5,7 +5,7 @@ The [IX_Section_ApplicationName_SectionName_Aspect_Discriminator](https://github
 
 ## Workaround
 ### Option 1
-Generate the Configuration database using the a [sql script](https://github.com/thinkabouthub/Configuration.EntityFramework/wiki/Database-Schema)
+Generate the Configuration database using the a [sql script](https://github.com/thinkabouthub/Configuration.EntityFramework/wiki/Database-Schema).
 
 ### Option 2
 The absence of this constraint may not be an issue. If you're not using the [Discriminator](https://github.com/thinkabouthub/Configuration.EntityFramework/wiki/Categorization-of-Data) feature or can ensure the (ApplicationName, SectionName, Aspect and Discriminator) is always unique than no action is required.
