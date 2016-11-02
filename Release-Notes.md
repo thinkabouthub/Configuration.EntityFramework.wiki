@@ -1,4 +1,4 @@
-# [configuration.entityframework 1.0.1.40](https://www.nuget.org/packages/Configuration.EntityFramework/1.0.1.40)
+# [configuration.entityframework 1.0.1.41](https://www.nuget.org/packages/Configuration.EntityFramework/1.0.1.41)
 Addition of the ['Descriminator'](https://github.com/thinkabouthub/Configuration.EntityFramework/wiki/Categorization-of-Data) field to the Section [table](https://github.com/thinkabouthub/Configuration.EntityFramework/wiki/Database-Schema). With the Descriminator field, a configuration section can be further categorized via a collection of Key-Value pairs defined using a Json formatted string.
 
 If you are upgrading from an earlier version of configuration.entityframework, you will need to perform the following  step
@@ -11,7 +11,7 @@ Filter appSettings for 'Patrick'.
 var config = new ConfigurationBuilder()
    .SetBasePath(Environment.CurrentDirectory)
    .AddJsonFile("appsettings.json", true, true)
-   .AddEntityFrameworkConfig(builder => builder.UseSqlServer(@"Data Source=.;Initial Catalog=Configuration;Integrated Security=True"), "applicationname', "settings", @"{""Username"":""Patrick""})
+   .AddEntityFrameworkConfig(builder => builder.UseSqlServer(@"Data Source=.;Initial Catalog=Configuration;Integrated Security=True"), "applicationname', @"{""Username"":""Patrick""})
    .Build();
 ```   
 
