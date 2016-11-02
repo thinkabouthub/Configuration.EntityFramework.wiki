@@ -37,15 +37,15 @@ Define localized strings for Australia and France compatible with EFStringLocali
 | PayrollWebAPI          | localization     | en-AU             |                                                
 | PayrollWebAPI          | localization     | fr-FR             |    
 
-# 4. Descriminator 
-With the Configuration.EntityFramework provider, data can be categorized based on Application, Section and Aspect. However, if greater granularity is required then the Descriminator field can be used. With the Descriminator field, a configuration section can be categorized via a collection of Key-Value pairs defined using a Json formatted string. 
+# 4. Discriminator
+With the Configuration.EntityFramework provider, data can be categorized based on Application, Section and Aspect. However, if greater granularity is required then the Discriminator field can be used. With the Discriminator field, a configuration section can be categorized via a collection of Key-Value pairs defined using a Json formatted string. 
 
 ## Example 1
 Segment appSettings for UserA and UserB
 
 ### Sample Configuration.Section table
 
-| ApplicationName        | Aspect           | Section           | Descriminator               |
+| ApplicationName        | Aspect           | Section           | Discriminator               |
 | ---------------------- | ---------------- | ----------------- | --------------------------- | 
 | PayrollWebAPI          | settings         | appSettings       | {"Username":"UserA"}        |
 | PayrollWebAPI          | settings         | appSettings       | {"Username":"UserB"}        |
@@ -56,7 +56,7 @@ Segment appSettings related to Test Environment for UserA and UserB
 
 ### Sample Configuration.Section table
 
-| ApplicationName        | Aspect           | Section           | Descriminator                                  |
+| ApplicationName        | Aspect           | Section           | Discriminator                                  |
 | ---------------------- | ---------------- | ----------------- | ---------------------------------------------- | 
 | PayrollWebAPI          | settings         | appSettings       | {"Environment":"Testing", "Username":"UserA"}  |
 | PayrollWebAPI          | settings         | appSettings       | {"Environment":"Testing", "Username":"UserB"}  |
