@@ -1,4 +1,4 @@
-# [configuration.entityframework 1.0.1.46](https://www.nuget.org/packages/Configuration.EntityFramework/1.0.1.46)
+# [configuration.entityframework 1.0.1.47](https://www.nuget.org/packages/Configuration.EntityFramework/1.0.1.47)
 Addition of the ['Discriminator'](https://github.com/thinkabouthub/Configuration.EntityFramework/wiki/Categorization-of-Data) field to the Section [table](https://github.com/thinkabouthub/Configuration.EntityFramework/wiki/Database-Schema). With the Discriminator field, a configuration section can be further categorized via a collection of Key-Value pairs defined using a Json formatted string.
 
 If you are upgrading from an earlier version of configuration.entityframework, you will need to perform the following  step
