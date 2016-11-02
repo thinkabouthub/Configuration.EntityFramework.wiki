@@ -14,6 +14,7 @@ CREATE TABLE [Configuration].[Section](
 	[Id] [int] IDENTITY(1,1) NOT NULL,
 	[ApplicationName] [nvarchar](50) NOT NULL,
 	[Aspect] [nvarchar](50) NULL,
+	[Descriminator] [nvarchar](max) NULL,
 	[SectionName] [nvarchar](50) NOT NULL,
 	[Modified] [datetime2](7) NULL,
 	[ModifiedUser] [nvarchar](50) NULL,
