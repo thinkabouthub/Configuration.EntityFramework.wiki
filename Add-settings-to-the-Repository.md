@@ -1,7 +1,7 @@
 The repository can be populated via a script, database tooling or even the EntityFrameworkCore ConfigurationContext.
 
 # Categorization of Configuration Data
-Before inserting data, it is important that you understand how to [categorize](https://github.com/thinkabouthub/Configuration.EntityFramework/wiki/Categorization-of-Configuration-Data) your data.
+Before inserting data, it is important that you understand how to [categorize](https://github.com/thinkabouthub/Configuration.EntityFramework/wiki/Categorization-of-Data) your data.
 
 # To Add Settings Programatically using the ConfigurationContext
 
