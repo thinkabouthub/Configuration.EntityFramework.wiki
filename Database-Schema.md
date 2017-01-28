@@ -41,7 +41,7 @@ CREATE TABLE [Configuration].[Setting](
 	[SectionId] [int] NOT NULL,
 	[Timestamp] [timestamp] NOT NULL,
 	[ValueType] [nvarchar](max) NULL,
-        [Json] [nvarchar](max) NULL,
+	[Json] [nvarchar](max) NULL,
     CONSTRAINT [PK_Setting] PRIMARY KEY CLUSTERED 
     (
 	    [Id] ASC
