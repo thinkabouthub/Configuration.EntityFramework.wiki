@@ -35,7 +35,7 @@ GO
 CREATE TABLE [Configuration].[Setting](
 	[Id] [int] IDENTITY(1,1) NOT NULL,
 	[DefaultValue] [nvarchar](max) NULL,
-	[Key] [nvarchar](50) NOT NULL,
+	[Key] [nvarchar](50) NULL,
 	[Modified] [datetime2](7) NULL,
 	[ModifiedUser] [nvarchar](50) NULL,
 	[SectionId] [int] NOT NULL,
