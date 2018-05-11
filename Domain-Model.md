@@ -3,9 +3,9 @@
 * Id - Unique Id.
 * SectionName - Unique Section Name.
 * ApplicationName - Unique Categorisation. This would usually be the name of an application, service or component.
-* Aspect - Cross-cutting concern. Such as Settings or Localization. 
-* Discriminator - Data Categorization.
-* Tenant 
+* Aspect - Cross-cutting concern. Such as Settings or Localization. see [Categorization of Data](https://github.com/thinkabouthub/Configuration.EntityFramework/wiki/Categorization-of-Data) for more details.
+* Discriminator - Data Categorization. see [Categorization of Data](https://github.com/thinkabouthub/Configuration.EntityFramework/wiki/Categorization-of-Data) for more details.
+* Tenant - Segment data based on Tenant. see [Categorization of Data](https://github.com/thinkabouthub/Configuration.EntityFramework/wiki/Categorization-of-Data) for more details. 
 * Modified - DateTime last modified.
 * ModifiedUser - User to last modify record.
 * Timestamp - ConcurrencyToken.
