@@ -3,6 +3,8 @@
 * Id - Unique Id.
 * SectionName - Unique Section Name.
 * ApplicationName - Unique Categorisation. This would usually be the name of an application, service or component.
+* Discriminator 
+* Tenant 
 * Modified - DateTime last modified.
 * ModifiedUser - User to last modify record.
 * Timestamp - ConcurrencyToken.
