@@ -40,6 +40,9 @@ Define localized strings for Australia and France compatible with EFStringLocali
 # 4. Discriminator
 With the Configuration.EntityFramework provider, data can be categorized based on Application, Section and Aspect. However, if greater granularity is required then the Discriminator field can be used. With the Discriminator field, a configuration section can be categorized via a collection of Key-Value pairs defined using a Json formatted string. 
 
+# 5. Tenant 
+The Configuration.EntityFramework provider now allows for the segmentation of settings based on a Tenant Identifier.
+
 ## Example 1
 Segment appSettings for UserA and UserB
 
