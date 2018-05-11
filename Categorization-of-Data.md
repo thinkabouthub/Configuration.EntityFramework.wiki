@@ -24,8 +24,8 @@ Define application settings
 
 | ApplicationName        | Aspect           | Section              |
 | ---------------------- | ---------------- | -------------------- | 
-| PayrollWebAPI          | settings         | appSettings          |
-| PayrollWebAPI          | settings         | connectionStrings    |
+| PayrollWebAPI          | Application      | appSettings          |
+| PayrollWebAPI          | Application      | connectionStrings    |
 
 ## Example 2
 Define localized strings for Australia and France compatible with EFStringLocalizer
@@ -34,8 +34,8 @@ Define localized strings for Australia and France compatible with EFStringLocali
 
 | ApplicationName        | Aspect           | Section           | 
 | ---------------------- | ---------------- | ----------------- |
-| PayrollWebAPI          | localization     | en-AU             |                                                
-| PayrollWebAPI          | localization     | fr-FR             |    
+| PayrollWebAPI          | Localization     | en-AU             |                                                
+| PayrollWebAPI          | Localization     | fr-FR             |    
 
 # 4. Discriminator
 With the Configuration.EntityFramework provider, data can be categorized based on Application, Section and Aspect. However, if greater granularity is required then the Discriminator field can be used. With the Discriminator field, a configuration section can be categorized via a collection of Key-Value pairs defined using a Json formatted string. 
@@ -47,8 +47,8 @@ Segment appSettings for UserA and UserB
 
 | ApplicationName        | Aspect           | Section           | Discriminator               |
 | ---------------------- | ---------------- | ----------------- | --------------------------- | 
-| PayrollWebAPI          | settings         | appSettings       | {"Username":"UserA"}        |
-| PayrollWebAPI          | settings         | appSettings       | {"Username":"UserB"}        |
+| PayrollWebAPI          | Application      | appSettings       | {"Username":"UserA"}        |
+| PayrollWebAPI          | Application      | appSettings       | {"Username":"UserB"}        |
 
 
 ## Example 2
@@ -58,8 +58,8 @@ Segment appSettings related to Test Environment for UserA and UserB
 
 | ApplicationName        | Aspect           | Section           | Discriminator                                  |
 | ---------------------- | ---------------- | ----------------- | ---------------------------------------------- | 
-| PayrollWebAPI          | settings         | appSettings       | {"Environment":"Testing", "Username":"UserA"}  |
-| PayrollWebAPI          | settings         | appSettings       | {"Environment":"Testing", "Username":"UserB"}  |
+| PayrollWebAPI          | Application      | appSettings       | {"Environment":"Testing", "Username":"UserA"}  |
+| PayrollWebAPI          | Application      | appSettings       | {"Environment":"Testing", "Username":"UserB"}  |
 
 # 5. Tenant 
 The Configuration.EntityFramework provider now allows for the segmentation of settings based on a Tenant Identifier.
