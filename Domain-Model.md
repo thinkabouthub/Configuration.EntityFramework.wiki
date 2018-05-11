@@ -3,7 +3,8 @@
 * Id - Unique Id.
 * SectionName - Unique Section Name.
 * ApplicationName - Unique Categorisation. This would usually be the name of an application, service or component.
-* Discriminator 
+* Aspect - Cross-cutting concern. Such as Settings or Localization. 
+* Discriminator - Data Categorization.
 * Tenant 
 * Modified - DateTime last modified.
 * ModifiedUser - User to last modify record.
